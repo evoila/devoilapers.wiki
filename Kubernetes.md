@@ -1,4 +1,4 @@
-# Kubernetes cheat sheet
+# Kubernetes Wiki
 
 ## Minikube
 ### Installation
